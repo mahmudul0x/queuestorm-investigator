@@ -1,0 +1,14 @@
+{
+  "ticket_id": "TKT-001",
+  "relevant_transaction_id": "TXN-9101",
+  "evidence_verdict": "consistent",
+  "case_type": "other",
+  "severity": "high",
+  "department": "customer_support",
+  "agent_summary": "Customer claims to have sent 5000 taka to a wrong number around 2pm today.",
+  "recommended_next_action": "Investigate the transaction and attempt to contact the counterparty to resolve the dispute.",
+  "customer_reply": "We have received your complaint and a support agent will review your case. Please do not share your PIN, OTP, or password with anyone, including our staff. We will contact you through official channels.",
+  "human_review_required": true,
+  "confidence": null,
+  "reason_codes": null
+}
